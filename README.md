@@ -85,7 +85,7 @@ Python, pandas, NumPy, statsmodels, matplotlib, seaborn.
 
 ## Acknowledgements
 
-Thanks to Qamar Abbas for guidance on this assignment. An AI assistant (Claude) was used for help with code and write-up; the analysis was reviewed by the author.
+Thanks to Sir Qamar Abbas for guidance on this assignment. An AI assistant (Claude) was used for help with code and write-up; the analysis was reviewed by the author.
 
 ## Author
 
