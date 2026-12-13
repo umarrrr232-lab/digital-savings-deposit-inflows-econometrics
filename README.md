@@ -89,4 +89,4 @@ Thanks to Qamar Abbas for guidance on this assignment. An AI assistant (Claude) 
 
 ## Author
 
-Muhammad Umar | [LinkedIn profile link]
+Muhammad Umar | [LinkedIn profile link](https://www.linkedin.com/in/umarrr30/)
